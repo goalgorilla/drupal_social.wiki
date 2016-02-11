@@ -4,13 +4,13 @@ Read [this](https://docs.google.com/document/d/1ni79RnmcoEOaCSyG_c1gv7pmircZIov_
 # Creating and running unit tests
 To create the Drupal social unit tests need to be placed in certain predefined directories. These directories are added to the file: `public_html/profiles/social/phpunit.xml.dist`. 
 
-## Docker installation
+## Running unit tests in Docker
 
 To run the unit tests in a docker environment use the `dev-scripts/unit_tests.sh` script.
 
     docker exec -it social_web_1 bash /root/dev-scripts/unit-tests.sh
 
-## PHPStorm installation
+## Running tests in PHPStorm
 
 To run the Drupal core unit tests add `unit-core` to the command argument --testsuite in the script. Try out that it works when calling `bash dev-scripts/run_docker_unit_tests.sh`
 
