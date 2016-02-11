@@ -8,21 +8,19 @@ To run the unit tests in a docker environment use the `dev-scripts/unit_tests.sh
 
     docker exec -it social_web_1 bash /root/dev-scripts/unit-tests.sh
 
-To run the Drupal core unit tests add `unit-core` to the command argument --testsuite in the script.
-
-Try out that it works when calling `bash dev-scripts/run_docker_unit_tests.sh`
+To run the Drupal core unit tests add `unit-core` to the command argument --testsuite in the script. Try out that it works when calling `bash dev-scripts/run_docker_unit_tests.sh`
 
 To run the unit tests on phpstorm first go to `public_html/drupal_build/drupal8/development/` and run.
-    composer install
+     composer install
 
 This will create binaries for the dev-tools in `public_html/drupal_build/drupal8/development/vendor/bin`
 
 Now go the the phpstorm preferences and go to `Languages & Frameworks > PHP > PHPUnit` Here use the `Use custom autoloader` and point it to `public_html/drupal_build/drupal8/development/vendor/bin/phpunit`. For the default configuration you can set the `public_html/profiles/social/phpunit.xml.dist` file.
 
 To run all the tests go to `run->edit-configurations` and add a PHPUnit task. Here specify the testsuite option to drupal social:
-    `--testsuite social`
+     --testsuite social
 
-If enabled it should also be possible to debug the code with Xdebug
+If enabled it should also be possible to debug the code with Xdebug at the top right corner. It is also possible to run individual tests by using the right mouse button and select run / debug.
 
 
 
