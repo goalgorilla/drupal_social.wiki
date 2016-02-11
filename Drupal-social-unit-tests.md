@@ -1,11 +1,29 @@
 # Prerequisites
 Read [this](https://docs.google.com/document/d/1ni79RnmcoEOaCSyG_c1gv7pmircZIov_gl-Q1E2OA7M/edit) document and follow the steps. In this document we’re going to assume all the steps in that document are followed and you’re able to work on this project with PHPStorm and all plugins that are mentioned in the several installation guides.
 
-# Placement
-To run the drupal core unit tests look at the `core/phpunit.xml.dist` file. There we can see that there are 3 different types of tests defined here. We have unit, kernel and functional tests.
+# Creating and running unit tests
+To create the Drupal social unit tests need to be placed in certain predefined directories. These directories are added to the file: `public_html/profiles/social/phpunit.xml.dist`. 
 
-To create the Drupal social unit tests need to be placed in certain predefined directories. You can find those directories in this file: `dev-scripts/phpunit.xml.dist`. This file is also be used to run the unit tests in the `dev-scripts/unit_tests.sh` script.
+To run the unit tests in a docker environment use the `dev-scripts/unit_tests.sh` script.
 
-    docker exec -it social_web_1 bash /root/dev-scripts/unit-tests.sh
+docker exec -it social_web_1 bash /root/dev-scripts/unit-tests.sh
+
+To run the Drupal core unit tests add `unit-core` to the command argument --testsuite in the script.
+
+Try out that it works when calling `bash dev-scripts/run_docker_unit_tests.sh`
+
+To run the unit tests on phpstorm first go to `public_html/drupal_build/drupal8/development/` and run.
+    composer install
+
+This will create binaries for the dev-tools in `public_html/drupal_build/drupal8/development/vendor/bin`
+
+Now go the the phpstorm preferences and go to `Languages & Frameworks > PHP > PHPUnit` Here use the `Use custom autoloader` and point it to `public_html/drupal_build/drupal8/development/vendor/bin/phpunit`. For the default configuration you can set the `public_html/profiles/social/phpunit.xml.dist` file.
+
+To run all the tests go to `run->edit-configurations` and add a PHPUnit task. Here specify the testsuite option to drupal social:
+    --testsuite social
+
+If enabled it should also be possible to debug the code with Xdebug
+
+
 
     
