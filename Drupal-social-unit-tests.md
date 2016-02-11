@@ -18,11 +18,11 @@ This will create binaries for the dev-tools in `public_html/drupal_build/drupal8
 
 Now go the the phpstorm preferences and go to `Languages & Frameworks > PHP > PHPUnit` Here use the `Use custom autoloader` and point it to `public_html/drupal_build/drupal8/development/vendor/bin/phpunit`. For the default configuration you can set the `public_html/profiles/social/phpunit.xml.dist` file.
 
-To run all the tests go to `run->edit-configurations` and add a PHPUnit task. Here specify the testsuite option to drupal social:
+To run all the tests go to `run->edit-configurations` and add a PHPUnit task. In the task specify the testsuite option to drupal social:
 
      --testsuite social
 
-If enabled it should also be possible to debug the code with Xdebug at the top right corner. It is also possible to run individual tests by using the right mouse button and select run / debug.
+It should also be possible to debug the code with Xdebug at the top right corner. It is also possible to run individual tests by using the right mouse button and select run / debug.
 
 
 
