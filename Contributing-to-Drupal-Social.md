@@ -51,13 +51,22 @@ The master branch should always be in a stable state. When working on specific b
 
 #### Definition of done
 
-We consider the work done when:
-- specs are clear
-- manual test is provided
-- build is passing
-- code complies to coding standards
-- an automated test is provided
-- code has been reviewed
+##### We consider the work of the **developer** done when:
+- Functionality passes the acceptance criteria
+- Manual test is provided, modified if needed and passing
+- Automated test is provided if needed and passing
+- Code complies to Drupal coding standards
+- A pull request is created, assigned to a reviewer and How-To-Test are provided
+- CI build is passing
+- If issue type is bug, a short description of the solution is provided
+- The JIRA item has been set to a reviewer with the correct status
+
+##### We consider the work of the **reviewer** done when:
+- The code looks good
+- The How-To-Test steps can be executed
+- The manual test is executed successfully
+- The pull request is merged into the correct branch
+- The JIRA item has been completed (and set to the PO?)
 
 [Full definition of done](https://docs.google.com/document/d/1KmU-UvzFiabxvh_QsSe30Xpq19kW-GarF-RLJf0Cyaw/edit)
 
