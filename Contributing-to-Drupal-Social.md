@@ -49,7 +49,7 @@ All of the code should comply to the coding standards defined on [drupal.org/cod
 
 The master branch should always be in a stable state. When working on specific bugs, features or improvements you should always work in a separate branch (preferably prefixed with feature/) which can eventually be merged into master.
 
-**Definition of done**
+#### Definition of done
 
 We consider the work done when:
 - specs are clear
