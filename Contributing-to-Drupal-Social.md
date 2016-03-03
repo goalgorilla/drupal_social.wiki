@@ -66,7 +66,7 @@ The master branch should always be in a stable state. When working on specific b
 - The How-To-Test steps can be executed
 - The manual test is executed successfully
 - The pull request is merged into the correct branch
-- The issue has been completed (and set to the PO?)
+- The issue has been completed
 
 [Full definition of done](https://docs.google.com/document/d/1KmU-UvzFiabxvh_QsSe30Xpq19kW-GarF-RLJf0Cyaw/edit)
 
