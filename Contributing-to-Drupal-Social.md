@@ -59,14 +59,14 @@ The master branch should always be in a stable state. When working on specific b
 - A pull request is created, assigned to a reviewer and How-To-Test are provided
 - CI build is passing
 - If issue type is bug, a short description of the solution is provided
-- The JIRA item has been set to a reviewer with the correct status
+- The issue has been set to a reviewer with the correct status
 
 ##### We consider the work of the **reviewer** done when:
 - The code looks good
 - The How-To-Test steps can be executed
 - The manual test is executed successfully
 - The pull request is merged into the correct branch
-- The JIRA item has been completed (and set to the PO?)
+- The issue has been completed (and set to the PO?)
 
 [Full definition of done](https://docs.google.com/document/d/1KmU-UvzFiabxvh_QsSe30Xpq19kW-GarF-RLJf0Cyaw/edit)
 
