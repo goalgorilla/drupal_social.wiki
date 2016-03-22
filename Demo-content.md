@@ -14,10 +14,15 @@ Currently it's only possible to **add** or **remove** ALL the content on a per c
 
     drush pm-enable social_demo -y
 
+After this you might want to clear the cache of your drush app:
 
+    drush cc drush
 
 ### Adding content
-
+To add content use:
+    drush sda file user topic event eventenrollment comment
 
 ### Removing content
+To remove content use:
+    drush sdr file user topic event eventenrollment comment
 
