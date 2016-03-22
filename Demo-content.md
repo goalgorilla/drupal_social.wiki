@@ -9,6 +9,9 @@ Next some **eventenrollments** are being created for the **events**. Also here d
 
 Finally some **comments** are begin added to the created content that can have **comments**, namely **events** and **topics**
 
+## Where to use
+This demo content will be available on the nightly build and on all development machines that install the site with the provided install script in this repository.
+
 ## How to use
 Currently it's only possible to **add** or **remove** ALL the content on a per content type basis. We use drush to add and remove the demo content. First step is then to enable the social_demo module:
 
