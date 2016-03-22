@@ -20,9 +20,11 @@ After this you might want to clear the cache of your drush app:
 
 ### Adding content
 To add content use:
+
     drush sda file user topic event eventenrollment comment
 
 ### Removing content
 To remove content use:
+
     drush sdr file user topic event eventenrollment comment
 
