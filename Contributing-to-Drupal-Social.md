@@ -3,9 +3,6 @@ Drupal Social is a Drupal 8 distribution for building social communities and int
 
 Do you want to join us in this effort? We are welcoming your [feedback](https://www.drupal.org/node/2581127), (development) time and/or financial support. For feedback we will use [D.O issue queue](https://www.drupal.org/project/issues/social) for other questions or suggestions please contact taco@goalgorilla.com.
 
-## Roadmap
-TODO Insert roadmap here
-
 ## Contribute code
 Development of the platform will take place on [Github](https://github.com/goalgorilla/drupal_social). To get you started quickly we have a [Docker image](https://hub.docker.com/r/goalgorilla/drupal_social/builds/) you can use to install the platform on your development machine.
 
