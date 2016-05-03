@@ -65,6 +65,17 @@ The master branch should always be in a stable state. When working on specific b
 - The pull request is merged into the correct branch
 - The issue has been completed
 
+### Commit messages guidelines ###
+[Jira](https://goalgorilla.cloudshards.net/secure/Dashboard.jspa) is used for the issue queue. In order to link the commits to profiles at drupal.org when we release the distribution use the following [template](https://www.drupal.org/node/52287):
+
+```
+[DS-#Issue] by [comma-separated usernames]: [Summary of the change]
+```
+For example:
+```
+DS-123 by nielsvandermolen, ronaldtebrake: Login with email and custom validation constraint on create account username field.
+```
+
 ## Creating issues
 
 Issue summaries: https://www.drupal.org/issue-summaries
