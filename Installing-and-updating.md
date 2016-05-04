@@ -23,7 +23,7 @@ Download and install the [toolbox](https://www.docker.com/docker-toolbox).
 
 Note that the docker projects have to be somewhere in your /Users/ directory in order to work (limitation for Mac and Windows). Note that /Users/<name>/Sites/Docker is fine.
 
-### 1.2.2 Install Drupal Social Containers and site ###
+### 1.2.2 Install Open Social Containers and site ###
 
 1. Start a docker machine (docker quickstart icon).
 
@@ -65,6 +65,6 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
 
 4. Continue to follow the steps. You should be able to use the site as expected.
 
-# 2. Updating Drupal Social #
+# 2. Updating Open Social #
 
 Currently there is no support for updating the site. If you want to have the latest code it is best to re-install the site.
