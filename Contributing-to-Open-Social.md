@@ -1,5 +1,5 @@
-## About Drupal Social
-Drupal Social is a Drupal 8 distribution for building social communities and intranets.
+## About Open Social
+Open Social is a Drupal 8 distribution for building social communities and intranets.
 
 Do you want to join us in this effort? We are welcoming your [feedback](https://www.drupal.org/node/2581127), (development) time and/or financial support. For feedback we will use [D.O issue queue](https://www.drupal.org/project/issues/social) for other questions or suggestions please contact taco@goalgorilla.com.
 
@@ -38,7 +38,7 @@ All of the code should comply to the coding standards defined on [drupal.org/cod
 
 **Automated testing**
 
-1. Functional tests: [Simpletest](https://www.drupal.org/simpletest) or [Behat](http://docs.behat.org/en/v3.0/) (Drupal Social tests are located in [/behat](https://github.com/goalgorilla/drupal_social/tree/master/behat))
+1. Functional tests: [Simpletest](https://www.drupal.org/simpletest) or [Behat](http://docs.behat.org/en/v3.0/) (Open Social tests are located in [/behat](https://github.com/goalgorilla/drupal_social/tree/master/behat))
 2. Unit tests: [Phpunit](https://www.drupal.org/phpunit)
 3. Upgrade tests: [Testing](https://www.drupal.org/node/1429136)
 
