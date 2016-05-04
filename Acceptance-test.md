@@ -1,4 +1,4 @@
-# Acceptance test in Drupal Social with PHPStorm 
+# Acceptance test in Open Social with PHPStorm 
 
 ## Installation and configuration
 
