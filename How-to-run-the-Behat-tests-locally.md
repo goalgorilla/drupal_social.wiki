@@ -2,7 +2,8 @@ We supply a Behat and Selenium container with VNC server which should be used to
 https://www.realvnc.com/download/viewer/
 
 1. Check that the Selenium and Behat containers are running
-```docker ps```
+
+`docker ps`
 
 2. If the containers are not running execute these commands in the root of your project (sometimes the Selenium container is a bit buggy):
 
