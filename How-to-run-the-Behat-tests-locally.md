@@ -23,4 +23,5 @@ https://www.realvnc.com/download/viewer/
 
 7. Go to `cd /root/behat/`
 
-8. Run a Behat tests: `behat --tags"DS-233"
+8. Run a Behat tests: 
+    `behat --tags"DS-233`
