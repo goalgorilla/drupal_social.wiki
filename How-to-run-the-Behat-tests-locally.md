@@ -2,6 +2,7 @@ We supply a Behat and Selenium container with VNC server which should be used to
 https://www.realvnc.com/download/viewer/
 
 We need these extra containers because Behat -> Selenium -> Web -> DB
+
                                              -> DB
 
 1. Check that the Selenium and Behat containers are running
