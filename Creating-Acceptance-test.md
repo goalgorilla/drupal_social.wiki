@@ -1,4 +1,5 @@
-# Acceptance test in Open Social with PHPStorm 
+# Acceptance test in Open Social with PHPStorm
+See (https://github.com/goalgorilla/drupal_social/wiki/How-to-run-the-Behat-tests-locally)[How to run Behat tests Locally) for how to run the Behat tests.
 
 ## Installation and configuration
 
