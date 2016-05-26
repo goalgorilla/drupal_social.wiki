@@ -5,9 +5,9 @@ https://www.realvnc.com/download/viewer/
 ```docker ps```
 
 2. If the containers are not running execute these commands in the root of your project (sometimes the Selenium container is a bit buggy):
-```docker stop social_selenium```
-```docker rm social_selenium```
-```docker-compose up -d```
+    docker stop social_selenium
+    docker rm social_selenium
+    docker-compose up -d
 
 3. Check the VNC port of the selenium 5900 container with `docker ps`
 
