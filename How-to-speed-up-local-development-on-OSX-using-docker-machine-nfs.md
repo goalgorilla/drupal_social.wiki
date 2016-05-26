@@ -10,7 +10,7 @@ The easiest method for now is to utilize the [docker-machine-nfs tool](https://g
   sudo tee /usr/local/bin/docker-machine-nfs > /dev/null && \
   sudo chmod +x /usr/local/bin/docker-machine-nfs`
 
-2. Setup an existing docker machine to use NFS. Use the name of your docker machine `docker-machine ls`
+2. Setup an existing docker machine to use NFS. Use the name of your docker machine `docker-machine ls`.
 
 `docker-machine-nfs default`
 
