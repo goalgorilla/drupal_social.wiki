@@ -1,6 +1,6 @@
 **Roadmap**
 
-* https://drupalsocial.storiesonboard.com/m/drupal-social-mvp
+* https://drupalsocial.storiesonboard.com/m/open-social
 
 **Drupal.org**
 
