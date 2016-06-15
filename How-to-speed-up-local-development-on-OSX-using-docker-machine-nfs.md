@@ -14,4 +14,4 @@ The easiest method for now is to utilize the [docker-machine-nfs tool](https://g
 
     `docker-machine-nfs default`
 
-3. In case of errors check the exports file /etc/exports, for example if you have used vagrant in the past.
+3. In case of errors check the exports file /etc/exports, for example if you have used vagrant in the past. A way to switch from vagrant projects to docker would be to run the command again to fix it `docker-machine-nfs default`
