@@ -8,11 +8,6 @@ A plugin system is based on three types:
 1. Activity actions: Plugin that handles the creation of a Message.
 2. Activity context: Responsible to determine which entities are eligible to be used and to which recipients an Activity should be created.
 3. Activity destinations: The output systems that have to be used to display the Activity (currently we have 4 activity stream outputs and one for the on-screen notifications.), the plugin should be used when we extend the outputs for other channels such as e-mail or slack.
-4. 
 
 # Overview
-
-
-
-
 
