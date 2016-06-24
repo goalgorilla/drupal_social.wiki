@@ -11,3 +11,5 @@ A plugin system is based on three types:
 
 # Overview
 
+[[images/activity-stream-overview.jpg]]
+
