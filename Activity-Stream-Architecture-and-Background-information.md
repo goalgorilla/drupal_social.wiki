@@ -27,6 +27,8 @@ Let's say you want to create a message for when a specific hook is fired. You ha
 
 Then in a message type you can specify the tokenized text, entity, action, context and destination and it should work.
 
+For examples how to create your custom plugins see the src/Plugin folder in the activity_creator module.
+
 # Queue / Cron
 Note that most messages are handled by the queuing system in the cron. This can be overridden per message type by enabling the "Create activity items direct instead of in Queue" settings.
 
