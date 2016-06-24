@@ -2,6 +2,7 @@
 Welcome to the Open Social wiki. Please pick a topic on the right side to start reading about this amazing project.
 
 Below some links to get you started:
+* [Installation](https://github.com/goalgorilla/drupal_social/blob/master/readme.md)
 * [Contributing to Open Social](https://github.com/goalgorilla/drupal_social/wiki/Contributing-to-Open-Social)
 * [Open Social Acceptance testing](https://github.com/goalgorilla/drupal_social/wiki/Creating-Acceptance-tests)
 * [Open Social Demo content](https://github.com/goalgorilla/drupal_social/wiki/Demo-content)
