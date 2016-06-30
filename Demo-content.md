@@ -24,7 +24,7 @@ After this you might want to clear the cache of your drush app:
 ### Adding content
 To add content use:
 
-    drush sda file user topic event eventenrollment comment
+    drush sda file user group topic event eventenrollment comment post
 
 ### Removing content
 To remove content use:
