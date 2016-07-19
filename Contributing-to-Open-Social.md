@@ -1,81 +1,85 @@
 ## About Open Social
-Open Social is a Drupal 8 distribution for building social communities and intranets.
+Open Social is a Drupal 8 distribution for building social communities, intranets, portals and any other social project you can dream of.
+Do you want to join us in this effort? We are welcoming your feedback, (development) time and/or financial support. For feedback we will use [D.O issue queue](https://www.drupal.org/project/issues/social) for other questions or suggestions please contact taco@goalgorilla.com.
 
-Do you want to join us in this effort? We are welcoming your [feedback](https://www.drupal.org/node/2581127), (development) time and/or financial support. For feedback we will use [D.O issue queue](https://www.drupal.org/project/issues/social) for other questions or suggestions please contact taco@goalgorilla.com.
+## Install the project
+Development of the platform will take place on [GitHub](https://github.com/goalgorilla/drupal_social). To get you started quickly we have a [Docker image](https://hub.docker.com/r/goalgorilla/drupal_social/builds/) you can use to install the platform on your development machine.
+There are a few things you need to know when you are going to start developing.
 
-## Contribute code
-Development of the platform will take place on [Github](https://github.com/goalgorilla/drupal_social). To get you started quickly we have a [Docker image](https://hub.docker.com/r/goalgorilla/drupal_social/builds/) you can use to install the platform on your development machine.
+Installation instructions can be found in the [Readme.md](https://github.com/goalgorilla/drupal_social/blob/master/readme.md) or you could install the distribution like any other installation profile in Drupal. Developers may also want to install the packaged ``social_devel`` helper module which ensures most of the necessary development modules are installed.
 
-There are a few things you need to know when you are going to start developing. 
+Once you setup the project and verified everything works properly by you're ready to go!
 
-### Installation
-Installation instructions can be found in the [Readme.md](https://github.com/goalgorilla/drupal_social/blob/master/readme.md) or you could install the distribution like any other installation profile in Drupal. Developers may also want to install the packaged social_devel helper module which ensures most of the necessary development modules are installed.
+## Choose an issue
+While the coding is done on GitHub, the issue queue is still taken care of on drupal.org. You can take a look at the [open issues](https://www.drupal.org/project/issues/search/social?assigned=&submitted=&project_issue_followers=&status%5B0%5D=Open&version%5B0%5D=8.x&issue_tags_op=%3D&issue_tags=&text=&&&&order=field_issue_priority&sort=desc), pick one you like and **assign it to you**.
 
-### Development Standards
+If you need help choosing an issue or working on one, join the Social [community hours](https://github.com/goalgorilla/drupal_social/wiki/Support#community-hours). 
+They are held every wednesday and friday on the ``#opensocial`` [IRC channel](https://www.drupal.org/irc).
 
-Since this is a Drupal distribution the [Drupal best practices](https://www.drupal.org/developing/best-practices) should be followed. 
+Tip: You can also view the issue queue as a [Kanban board](https://contribkanban.com/board/social).
 
-**Where do I find what?**
+## Prepare your fork
 
-You can find the install profile in: /profiles/social. The install profile includes all of the packaged:
+**Note**: You will need a GitHub account for contributing.
 
-- config
-- modules
-- unit tests
+Visit the Open Social [repository on GitHub](https://github.com/goalgorilla/drupal_social) and click the **fork** button. That will create a copy of the repository on your GitHub account.
 
-The module directory has the following structure:
-
-- contrib
-- development
-- custom
-- features
-
-The feature folder contains all the custom code and configuration necessary for a given functionality.
-
-**Coding standards**
-
-All of the code should comply to the coding standards defined on [drupal.org/coding-standards](https://www.drupal.org/coding-standards).
-
-**Automated testing**
-
-1. Functional tests: [Simpletest](https://www.drupal.org/simpletest) or [Behat](http://docs.behat.org/en/v3.0/) (Open Social tests are located in [/behat](https://github.com/goalgorilla/drupal_social/tree/master/behat))
-2. Unit tests: [Phpunit](https://www.drupal.org/phpunit)
-3. Upgrade tests: [Testing](https://www.drupal.org/node/1429136)
-
-**GIT flow**
-
-The master branch should always be in a stable state. When working on specific bugs, features or improvements you should always work in a separate branch (preferably prefixed with feature/) which can eventually be merged into master.
-
-#### Definition of done
-
-##### We consider the work of the **developer** done when:
-- Functionality passes the acceptance criteria
-- Manual test is provided, modified if needed and passing
-- Automated test is provided if needed and passing
-- Code complies to Drupal coding standards
-- A pull request is created, assigned to a reviewer and How-To-Test are provided
-- CI build is passing
-- If issue type is bug, a short description of the solution is provided
-- The issue has been set to a reviewer with the correct status
-
-##### We consider the work of the **reviewer** done when:
-- The code looks good
-- The How-To-Test steps can be executed
-- The manual test is executed successfully
-- The pull request is merged into the correct branch
-- The issue has been completed
-
-### Commit messages guidelines ###
-[Jira](https://goalgorilla.cloudshards.net/secure/Dashboard.jspa) is used for the issue queue. In order to link the commits to profiles at drupal.org when we release the distribution use the following [template](https://www.drupal.org/node/52287):
-
+Now go to the your open social folder and add your fork:
 ```
-[DS-#Issue] by [comma-separated usernames]: [Summary of the change]
-```
-For example:
-```
-DS-123 by nielsvandermolen, ronaldtebrake: Login with email and custom validation constraint on create account username field.
+git remote add fork git@github.com:YOUR_USER/commerce.git
 ```
 
-## Creating issues
+Replace YOUR_USER with your username (the full url is shown on your fork's GitHub page).
+You will now be able to push new branches to your fork and create [pull requests](https://help.github.com/articles/using-pull-requests) against the main repository.
 
-Issue summaries: https://www.drupal.org/issue-summaries
+## Create pull request
+Remember to create a branch before start developing! It's name should contain the issue id and a slug to tell what the thing you're working on is about, for example: **feature/2747585-group-comments**.
+
+Once you're done with development, push your commits to your fork:
+
+```
+git commit -a -m "Issue 2747585: Fix open group content permissions"
+git push fork feature/2747585-group-comments
+```
+
+You can now go to your fork's GitHub page and create a pull request. 
+
+Your pull request should link to the drupal.org issue, and vice-versa.
+
+When you are going to create Pull Request it would be nice to have Steps For Review within your Pull Requests summary for helping others to understand how to test your feature or bug fix.
+
+After your code has been reviewed, you might be asked to perform some changes and then have them reviewed again. Updating the branch will automatically update the related pull request.
+
+![](images/github_pr_example.png)
+
+## Keep your branch up to date
+
+Your forked repository and the original one (called origin) will eventually get out of sync. 
+Periodically update your fork by doing:
+
+```
+# Update your local branch.
+git checkout master
+git pull origin/master
+# Push the update to your GitHub fork.
+git push fork master
+```
+
+Your pull request might also need rebasing, to re-apply your changes on top of the latest code. 
+Once you've updated the master branch (8.x-2.x), rebase your branch:
+
+```
+git checkout feature/2747585-group-comments
+git rebase master
+git push -f fork feature/2747585-group-comments
+```
+
+## Keep the conventions in mind
+* Always create or pick an issue in the [drupal.org issue queue](http://drupal.org/project/issues/social) for every pull request you are working on.
+* When you create new issue please follow [Issue Summary Template standards](https://www.drupal.org/issue-summaries).
+* Always cross-reference the Issue in the Pull Request and the Pull Request in the Issue.
+* Always create a new branch for every pull request: its name should contain a brief summary of the ticket and its issue id, ``e.g feature/2747585-group-comments``.
+* Don’t forget about [Drupal coding standards](https://www.drupal.org/coding-standards) and our [Open Social development standards](https://github.com/goalgorilla/drupal_social/wiki/Development-Standards.md). 
+
+We would appreciate your help! Happy contributing :)
+
