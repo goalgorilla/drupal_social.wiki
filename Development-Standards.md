@@ -1,4 +1,4 @@
-Since this is a Drupal distribution the []Drupal best practices](https://www.drupal.org/developing/best-practices) should be followed.
+Since this is a Drupal distribution the [Drupal best practices](https://www.drupal.org/developing/best-practices) should be followed.
 
 ## Where do I find what?
 
