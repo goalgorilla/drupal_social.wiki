@@ -3,10 +3,9 @@ Open Social is a Drupal 8 distribution for building social communities, intranet
 Do you want to join us in this effort? We are welcoming your feedback, (development) time and/or financial support. For feedback we will use [D.O issue queue](https://www.drupal.org/project/issues/social) for other questions or suggestions please contact taco@goalgorilla.com.
 
 ## Install the project
-Development of the platform will take place on [GitHub](https://github.com/goalgorilla/drupal_social). To get you started quickly we have a [Docker image](https://hub.docker.com/r/goalgorilla/drupal_social/builds/) you can use to install the platform on your development machine.
-There are a few things you need to know when you are going to start developing.
+Development of the platform will take place on [GitHub](https://github.com/goalgorilla/open_social). To get you started quickly we have a this [repository](https://github.com/goalgorilla/drupal_social) with some Docker-compose files to install our [Docker image](https://hub.docker.com/r/goalgorilla/drupal_social/builds/).
 
-Installation instructions can be found in the [Readme.md](https://github.com/goalgorilla/drupal_social/blob/master/readme.md) or you could install the distribution like any other installation profile in Drupal. Developers may also want to install the packaged ``social_devel`` helper module which ensures most of the necessary development modules are installed.
+Installation instructions can be found in the [Wiki](https://github.com/goalgorilla/drupal_social/wiki/Installing-and-updating). Developers may also want to install the packaged ``social_devel`` helper module which ensures most of the necessary development modules are installed.
 
 Once you setup the project and verified everything works properly by you're ready to go!
 
@@ -22,7 +21,7 @@ Tip: You can also view the issue queue as a [Kanban board](https://contribkanban
 
 **Note**: You will need a GitHub account for contributing.
 
-Visit the Open Social [repository on GitHub](https://github.com/goalgorilla/drupal_social) and click the **fork** button. That will create a copy of the repository on your GitHub account.
+Visit the Open Social [repository on GitHub](https://github.com/goalgorilla/open_social) and click the **fork** button. That will create a copy of the repository on your GitHub account.
 
 Now go to the your open social folder and add your fork:
 ```
