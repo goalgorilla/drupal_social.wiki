@@ -2,19 +2,19 @@ Since this is a Drupal distribution the [Drupal best practices](https://www.drup
 
 ## Where do I find what?
 
-You can find the install profile in: /profiles/social. The install profile includes all of the packaged:
+You can find the install profile in: /profiles/contrib/social. The install profile includes all of the packaged:
 
 * config
 * modules
 * unit tests
 
 The module directory has the following structure:
-* contrib
-* development
 * custom
-* features
+* social_features
 
 The feature folder contains all the custom code and configuration necessary for a given functionality.
+
+Since the installation is composer-based contrib modules and themes will be installed in the appropriate directory in the Drupal root.
 
 ### Coding standards
 
@@ -22,7 +22,7 @@ All of the code should comply to the coding standards defined on [drupal.org/cod
 
 ### Automated testing
 
-1. Functional tests: [Simpletest](https://www.drupal.org/simpletest) or [Behat](http://docs.behat.org/en/v3.0/)(Open Social tests are located in [/behat](https://github.com/goalgorilla/drupal_social/tree/master/behat))
+1. Functional tests: [Simpletest](https://www.drupal.org/simpletest) or [Behat](http://docs.behat.org/en/v3.0/)(Open Social tests are located in [tests/behat](https://github.com/goalgorilla/open_social/tree/8.x-1.x/tests/behat))
 
 2. Unit tests: [Phpunit](https://www.drupal.org/phpunit)
 
