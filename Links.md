@@ -20,3 +20,5 @@
 
 * Docker: https://hub.docker.com/r/goalgorilla/drupal_social/
 * Travis CI: https://travis-ci.org/goalgorilla/drupal_social/
+* Open Social Profile: https://github.com/goalgorilla/open_social/
+* Open Social Composer project template: https://github.com/goalgorilla/social_template/
