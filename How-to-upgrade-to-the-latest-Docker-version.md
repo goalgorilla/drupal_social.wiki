@@ -7,7 +7,7 @@ docker ps
 
 **SSH into the container:**
 ```
-docker exec -it social_web_1 bash
+docker exec -it social_web bash
 ```
 Here you can use _drush_ and _drupal list_.
 
@@ -21,7 +21,7 @@ rm -rf sites/default/files
 
 **Now run the install script on your host machine again.**
 ```
-docker exec -it social_web_1 bash /root/dev-scripts/install/install_script.sh
+docker exec -it social_web bash /root/dev-scripts/install/install_script.sh
 ```
 
 **To view emails go to:**
