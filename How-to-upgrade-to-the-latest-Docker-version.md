@@ -11,7 +11,7 @@ docker exec -it social_web bash
 ```
 Here you can use _drush_ and _drupal list_.
 
-**If you want to re-install, execute these commands in the social_web_1 container:**
+**If you want to re-install, execute these commands in the social_web container:**
 ```
 drush sql-drop -y;
 rm -f sites/default/settings.php
