@@ -1,20 +1,34 @@
+# Prerequisites 
+
+We highly recommend using composer for installing and updating Open Social.
+
+This is where you can get [Composer](https://getcomposer.org/download/)
+
 # 1. Installation #
 
-## 1.1 Installation with Drush ##
+- [1.1 Quick Download & installation](#1.1)
+- [1.2 Download & Installation for contributing](#1.2)
 
-1. Clone this repository to the directory of your choice (e.g. ~/Sites/social).
+## <a name="1.1"></a> 1.1 Quick Download & installation ##
 
-2. The Drupal Root is in the public_html directory.
+1. Run this command and replace DIRECTORY with the directory of your choice this is where Open Social will be installed.
 
-3. Use drush site-install to install the profile:
+    ```
+composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction
+    ```
+
+2. The Drupal Root is in DIRECTORY/html. 
+
+3. You can install drupal through the browser as any other drupal installation or use drush site-install to install the profile:
 
     ```
     drush -y site-install social --db-url=mysql://root:root@db:3306/social
     ```
 
-4. That's it, the site is installed. Now you just have to configure your Apache.
+4. That's it, the site is installed!
 
-## 1.2 Installation with Docker ##
+
+## <a name="1.2"></a> 1.2 Download & Installation for contributing ##
 
 We supply docker-compose files and Docker containers to quickly get you started on your local environment.
 
@@ -29,9 +43,15 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
 
 2. Clone this repository to the directory of your choice (e.g. ~/Sites/social).
 
-3. Go inside the folder in which you cloned this repository (where the docker-compose.yml file is).
+3. Go inside the folder in which you cloned this repository (where the composer.json and docker-compose.yml file is).
 
-4. Build and start the docker containers.
+4. Run composer installation which will create a html directory with the distribution and drupal core in it.
+ 
+    ```
+    composer install
+    ```
+
+5. Build and start the docker containers.
     ```
     docker-compose up -d
     ```
@@ -55,15 +75,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     docker run -d -p 80:80 --name=proxy -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy
     ```
 
-## 1.3 Installation with Drupal Interface ##
 
-1. Put the contents of the public_html directory in a website root.
-
-2. Go to install.php in the browser.
-
-3. Do a normal installation and select install profile: Social.
-
-4. Continue to follow the steps. You should be able to use the site as expected.
 
 # 2. Updating Open Social #
 
