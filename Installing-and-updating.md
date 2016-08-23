@@ -2,12 +2,13 @@
 
 We highly recommend using composer for installing and updating Open Social.
 
-This is where you can get [Composer](https://getcomposer.org/download/)
+This is where you can get [Composer](https://getcomposer.org/download/), also for downloading it through drupal.org, you still need it for a proper installation.
 
 # 1. Installation #
 
 - [1.1 Quick Download & installation](#1.1)
 - [1.2 Download & Installation for contributing](#1.2)
+- [1.3 Download through Drupal.org](#1.3)
 
 ## <a name="1.1"></a> 1.1 Quick Download & installation ##
 
@@ -75,7 +76,18 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     docker run -d -p 80:80 --name=proxy -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy
     ```
 
+## <a name="1.1"></a> 1.3 Download & Installation through drupal.org ##
 
+1. Download it through [Our project page](drupal.org/project/social)
+
+2. Install it as normal
+
+3. See any requirement errors? Be sure to run the following from your document root to install them correctly.
+
+```
+composer config repositories.drupal composer https://packages.drupal.org/8
+composer require "drupal/address ~1.0"
+```
 
 # 2. Updating Open Social #
 
