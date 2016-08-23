@@ -76,7 +76,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     docker run -d -p 80:80 --name=proxy -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy
     ```
 
-## <a name="1.1"></a> 1.3 Download & Installation through drupal.org ##
+## <a name="1.3"></a> 1.3 Download & Installation through drupal.org ##
 
 1. Download it through [Our project page](drupal.org/project/social)
 
