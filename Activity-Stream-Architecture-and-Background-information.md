@@ -33,3 +33,19 @@ For examples how to create your custom plugins see the src/Plugin folder in the 
 Note that most messages are handled by the queuing system in the cron. This can be overridden per message type by enabling the "Create activity items direct instead of in Queue" settings.
 
 In order to run the queue manually you can use ``drush core-cron``. To see the items in the queue workers use ``drush queue-list`` and ``drush queue-run <worker_name>`` to trigger a worker manually.
+
+# Current implementation of activities
+| Activity Name  | Profile | Home | Group | Explore | Notifications |
+| ------------- | ------------- |------------- |------------- |------------- |------------- |
+| Create comment on node in the community  | x  | | | | |
+| Create comment on node in the group | x | x | x | | |
+| Create comment on post in the community |  x | | | | |
+| Create comment on post in the group |	x | x | x | | |
+| Create event | x | x | x | x | x |
+| Create event in group | x | x | x | | x |
+| Create post in a group |  x | x | x | | |
+| Create post in the community | x | x | | x  | |
+| Create post on profile | x | | | | x |
+| Create topic | x | x | x | x | x |
+| Create topic in group | x | x | x | | x |
+
