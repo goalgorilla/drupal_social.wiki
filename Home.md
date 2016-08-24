@@ -4,7 +4,7 @@ Please pick a topic on the right side to start reading about this the project =>
 
 Below some starting suggestions:
 
-[Installation](https://github.com/goalgorilla/drupal_social/blob/master/readme.md)
+[Installation](https://github.com/goalgorilla/drupal_social/wiki/Installing-and-updating)
 
 [Contributing to Open Social (code)](https://github.com/goalgorilla/drupal_social/wiki/Contributing-to-Open-Social)
 
