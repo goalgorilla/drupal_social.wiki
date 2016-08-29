@@ -37,7 +37,7 @@ Remember to create a branch before start developing! It's name should contain th
 Once you're done with development, push your commits to your fork:
 
 ```
-git commit -a -m "Issue 2747585: Fix open group content permissions"
+git commit -a -m "Issue 2747585 by <drupal.org username>: Fix open group content permissions"
 git push fork feature/2747585-group-comments
 ```
 
