@@ -23,9 +23,11 @@ Tip: You can also view the issue queue as a [Kanban board](https://contribkanban
 
 Visit the Open Social [repository on GitHub](https://github.com/goalgorilla/open_social) and click the **fork** button. That will create a copy of the repository on your GitHub account.
 
-Now go to the your open social folder and add your fork:
+Now navigate to the your open social folder and add your fork:
 ```
-git remote add fork git@github.com:YOUR_USER/commerce.git
+# If you use our development workflow, this is where you will find the open_social folder
+cd ~/Sites/drupal_social/html/profiles/contrib/social
+git remote add fork git@github.com:YOUR_USER/open_social.git
 ```
 
 Replace YOUR_USER with your username (the full url is shown on your fork's GitHub page).
