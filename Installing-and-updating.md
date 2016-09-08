@@ -36,7 +36,7 @@ We supply docker-compose files and Docker containers to quickly get you started 
 ### 1.2.1 Install Docker Toolbox ###
 Download and install the [toolbox](https://www.docker.com/docker-toolbox).
 
-Note that the docker projects have to be somewhere in your /Users/ directory in order to work (limitation for Mac and Windows). Note that /Users/<name>/Sites/Docker is fine.
+Note that the docker projects have to be somewhere in your /Users/ directory in order to work (limitation for Mac and Windows). Note that /Users/< name >/Sites/Docker is fine.
 
 ### 1.2.2 Install Open Social Containers and site ###
 
@@ -66,9 +66,9 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     docker-machine ls
     ```
 
-6. Run the install script on your host machine.
+6. Run the install script on your host machine. (The image name should be social_web, but if it's not working check it out with docker ps and change social_web in the line below accordingly)
     ```
-    sh docker_build/drupal8/install_script.sh
+    docker exec social_web bash /root/dev-scripts/install/install_script.sh
     ```
 
 7. Add the proxy container.
