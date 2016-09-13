@@ -53,6 +53,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     ```
 
 5. Build and start the docker containers.
+
     ```
     docker-compose up -d
     ```
@@ -67,11 +68,13 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     ```
 
 6. Run the install script on your host machine. (The image name should be social_web, but if it's not working check it out with docker ps and change social_web in the line below accordingly)
+
     ```
     docker exec social_web bash /root/dev-scripts/install/install_script.sh
     ```
 
 7. Add the proxy container.
+
     ```
     docker run -d -p 80:80 --name=proxy -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy
     ```
@@ -84,11 +87,60 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
 
 3. See any requirement errors? Be sure to run the following from your document root to install them correctly.
 
-```
-composer config repositories.drupal composer https://packages.drupal.org/8
-composer require "drupal/address ~1.0"
-```
+    ```
+    composer config repositories.drupal composer https://packages.drupal.org/8
+    composer require "drupal/address ~1.0"
+    ```
 
 # 2. Updating Open Social #
 
-Currently there is no support for updating the site. If you want to have the latest code it is best to re-install the site.
+There will be a supported update path for Open Social since release beta1. It is best to update Open Social first on a local development environment to test potential issues. Before you push to production you should make sure everything is enabled properly and your configuration changes are still implemented.
+
+Note that the update process is very similar to [Drupal Core](https://www.drupal.org/docs/7/updating-your-drupal-site/update-procedure-in-drupal-8) with the exception that the provided configuration changes will need to be re-imported via Features.
+
+**1. Get the latest code.**
+
+If you are using Composer you should be able to update to the latest version with this command:
+
+`
+composer update
+`
+
+If you have downloaded the files from Drupal.org initially updating will take more time because you will need to remove all the old files and folders manually and replace with the newly downloaded files. Make sure to re-add any extra themes, modules, settings.php etc. as well.
+
+**2. Clear caches.**
+
+With Drush:
+
+`
+drush cache-rebuild
+`
+
+Or at: /admin/config/development/performance.
+
+**3. Run database updates.**
+
+With Drush:
+
+`
+drush updb
+drush entup
+`
+
+Or run /update.php on your site.
+
+**4. Revert Features of bundle Social.**
+
+Be careful when reverting features since this will overwrite any changes you made to the configuration in the Open Social Features.
+
+With Drush:
+
+`
+drush -y fra --bundle=social
+`
+
+Or enable features_ui module and go to /admin/config/development/features. Make sure to select the bundle 'Social' in the form. Now go to the 'Differences' tab and select which changes you would like to import.
+
+**5. Finalising installation.**
+
+That's it! Open Social is updated to the latest version on your local environment. Depending on your own workflow you may want to re-do this on another environment or export the configuration and add the changes to version control.
