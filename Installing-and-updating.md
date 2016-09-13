@@ -141,6 +141,8 @@ drush -y fra --bundle=social
 
 Or enable features_ui module and go to /admin/config/development/features. Make sure to select the bundle 'Social' in the form. Now go to the 'Differences' tab and select which changes you would like to import.
 
+Note: at the moment not all changes are imported correctly, e.g. block configuration when using a subtheme instead of the Social Base theme. If this is the case it is best to review all the changes and change configuration manually if needed.
+
 **5. Finalising installation.**
 
 That's it! Open Social is updated to the latest version on your local environment. Depending on your own workflow you may want to re-do this on another environment or export the configuration and add the changes to version control.
