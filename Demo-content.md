@@ -22,9 +22,11 @@ After this you might want to clear the cache of your drush app:
     drush cc drush
 
 ### Adding content
-To add content use:
+To add content use the following command:
 
     drush sda file user group topic event eventenrollment comment post
+
+The order (e.g. file -> user -> group) is important because the content is dependent on each other.
 
 ### Removing content
 To remove content use:
