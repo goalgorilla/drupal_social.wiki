@@ -124,7 +124,9 @@ With Drush:
 
 `
 drush updb
+`
 
+`
 drush entup
 `
 
