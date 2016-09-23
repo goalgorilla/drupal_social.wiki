@@ -106,7 +106,12 @@ If you are using Composer you should be able to update to the latest version wit
 composer update
 `
 
-If you have downloaded the files from Drupal.org initially updating will take more time because you will need to remove all the old files and folders manually and replace with the newly downloaded files. Make sure to re-add any extra themes, modules, settings.php etc. as well.
+If you have downloaded the files from Drupal.org initially updating will take more time because you will need to remove all the old files and folders manually and replace with the newly downloaded files. Make sure to re-add any extra themes, modules, settings.php etc. as well. Next to that you have to download the dependencies again by using, this is because the vendor folder got removed. 
+
+```
+composer config repositories.drupal composer https://packages.drupal.org/8
+composer require "drupal/address ~1.0"
+```
 
 **2. Clear caches.**
 
