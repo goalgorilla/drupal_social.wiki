@@ -36,20 +36,20 @@ To remove content use:
 ## Demo accounts
 The demo account that are create have a simple username and the password is the same as the username. Below the demo account you can login with:
 
-* jorikscholten
-* onnovanveldhuizen
-* arturovidal
-* gianlucapancetta
-* hermanbrood
-* willemwilmink
-* matthewmurdock
-* bobhunter
-* robertgalbraith
-* andreaskaplan
-* markzuckerberg
-* raymondspanjar
-* tomanderson
-* noahglass
+* alisonhendrix
+* benflorez
+* chrishall
+* darrenjohnson
+* EAA_official
+* jannamiesner
+* michelleclark
+* paulharris
+* petershaw
+* robertandrews
+* shaunberkley
+* student_01
+* susanwilliams
+* thomaswolf
 
 ## Technical information
 The demo content is being generated from YML files. All content is unique by a UUID. Also all entity references are done using these unique UUIDs. 
