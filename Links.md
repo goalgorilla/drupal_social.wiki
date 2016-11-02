@@ -14,7 +14,6 @@
 **Design**
 
 * Styleguide: http://goalgorilla.github.io/drupal_social/index.html
-* Graphical designs: https://drive.google.com/drive/u/0/folders/0B52xjwljniueOEFSN2pJVm1DWmc
 
 **Development**
 
