@@ -70,7 +70,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
 6. Run the install script on your host machine. (The image name should be social_web, but if it's not working check it out with docker ps and change social_web in the line below accordingly)
 
     ```
-    docker exec social_web bash /root/dev-scripts/install/install_script.sh
+    docker exec social_web bash /var/www/dev-scripts/install/install_script.sh
     ```
 
 7. Add the proxy container.
