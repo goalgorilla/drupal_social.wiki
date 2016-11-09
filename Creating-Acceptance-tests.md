@@ -5,15 +5,11 @@ See [How to run Behat tests Locally](https://github.com/goalgorilla/drupal_socia
 
 ### Installation
 
-1. Go to docker_build/drupal8/development
+1. Go to the drupal_social root directory.
 
 2. Update local composer: composer self-update
 
-3. Update from composer file: composer update
-
-4. Check if you have a vendor directory now
-
-5. You are ready to roll
+3. Update from composer.json file: composer update
 
 ### Configuration
 1. Open PHPStorm
@@ -22,6 +18,6 @@ See [How to run Behat tests Locally](https://github.com/goalgorilla/drupal_socia
 
 3. Go to "Languages & Frameworks" >> "PHP" >> "Behat"
 
-4. Set the path to the behat directory to your newly created vendor directory (docker_build/drupal8/development/vendor/bin/behat)
+4. Set the path to the behat directory to your newly created vendor directory (vendor/bin/behat)
 
 5. Ready to roll
