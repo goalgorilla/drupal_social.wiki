@@ -21,7 +21,7 @@ https://www.realvnc.com/download/viewer/
 
 6. Go inside the Behat container `docker exec -it social_behat bash`
 
-7. Go to `cd /root/behat/`
+7. Go to `cd /var/www/html/profiles/contrib/social/tests/behat`
 
 8. Run a Behat tests: 
-    `behat --tags"DS-233`
+    `/var/www/vendor/bin/behat --tags "DS-233"`
