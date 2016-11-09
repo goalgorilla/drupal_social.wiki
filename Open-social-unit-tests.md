@@ -8,7 +8,7 @@ To create the Open Social unit tests need to be placed in certain predefined dir
 
 To run the unit tests in a docker environment use the `dev-scripts/unit_tests.sh` script.
 
-    docker exec -it social_web bash /root/dev-scripts/unit-tests.sh
+    docker exec -it social_web bash /var/www/dev-scripts/unit-tests.sh
 
 ## Running tests in PHPStorm
 
