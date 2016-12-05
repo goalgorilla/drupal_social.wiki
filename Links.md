@@ -8,7 +8,6 @@
 
 **Prototype**
 
-* Low fidelity: http://prototype.goalgorilla.com/drupalsocial/current/
 * High fidelity: http://goalgorilla.github.io/drupal_social/prototype.html
 
 **Design**
