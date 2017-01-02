@@ -9,6 +9,7 @@ This is where you can get [Composer](https://getcomposer.org/download/), also fo
 - [1.1 Quick Download & installation](#1.1)
 - [1.2 Download & Installation for contributing](#1.2)
 - [1.3 Download through Drupal.org](#1.3)
+- [1.3.1 Installation of Social User Export] (#1.3.1)
 
 ## <a name="1.1"></a> 1.1 Quick Download & installation ##
 
@@ -91,6 +92,16 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     composer config repositories.drupal composer https://packages.drupal.org/8
     composer require "drupal/address ~1.0"
     ```
+
+## <a name="1.3.1"></a> 1.3.1 Installation of Social User Export ##
+
+Did you download Open Social through drupal.org and not composer? And you want to use the Social User CSV export? Follow these additional installation steps when you see the message: "CSV Serialization requires the League\Csv library." 
+
+1. We need to add the library for csv_serialization:
+
+```
+composer require drupal/csv_serialization
+```
 
 # 2. Updating Open Social #
 
