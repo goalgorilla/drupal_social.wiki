@@ -12,7 +12,9 @@ Once you setup the project and verified everything works properly by you're read
 ## Choose an issue
 While the coding is done on GitHub, the issue queue is still taken care of on drupal.org. You can take a look at the [open issues](https://www.drupal.org/project/issues/search/social?assigned=&submitted=&project_issue_followers=&status%5B0%5D=Open&version%5B0%5D=8.x&issue_tags_op=%3D&issue_tags=&text=&&&&order=field_issue_priority&sort=desc), pick one you like and **assign it to you**.
 
-If you need help choosing an issue or working on one, join the Social [community hours](https://github.com/goalgorilla/drupal_social/wiki/Support#community-hours). 
+Or go directly to the list of [feature requests](https://www.drupal.org/project/issues/social?text=&status=Open&priorities=All&categories=3&version=All&component=All) which show you all the features the community wants to see in Open Social, it would be great if you can help out. 
+
+If you still need help choosing an issue or working on one, join the Social [community hours](https://github.com/goalgorilla/drupal_social/wiki/Support#community-hours). 
 They are held every wednesday and friday on the ``#opensocial`` [IRC channel](https://www.drupal.org/irc).
 
 Tip: You can also view the issue queue as a [Kanban board](https://contribkanban.com/board/social).
