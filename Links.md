@@ -1,6 +1,6 @@
 **Roadmap**
 
-* https://drupalsocial.storiesonboard.com/m/open-social
+* https://www.drupal.org/node/2766871
 
 **Drupal.org**
 
