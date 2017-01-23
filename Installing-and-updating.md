@@ -61,20 +61,20 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
 
     This will build multiple containers (see the Dockerfile in docker_build/drupal8) and all the dependencies.
 
-5. Add social.dev and mailcatcher.social.dev to your /etc/hosts file based on the ip of the docker machine.
+6. Add social.dev and mailcatcher.social.dev to your /etc/hosts file based on the ip of the docker machine.
 
     If necessary you can find the IP with this command on your host machine:
     ```
     docker-machine ls
     ```
 
-6. Run the install script on your host machine. (The image name should be social_web, but if it's not working check it out with docker ps and change social_web in the line below accordingly)
+7. Run the install script on your host machine. (The image name should be social_web, but if it's not working check it out with docker ps and change social_web in the line below accordingly)
 
     ```
     docker exec social_web bash /var/www/scripts/social/install/install_script.sh
     ```
 
-7. Add the proxy container.
+8. Add the proxy container.
 
     ```
     docker run -d -p 80:80 --name=proxy -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy
@@ -82,7 +82,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
 
 ## <a name="1.3"></a> 1.3 Download & Installation through drupal.org ##
 
-1. Download it through [Our project page](drupal.org/project/social)
+1. Download it through [Our project page](http://www.drupal.org/project/social)
 
 2. Install it as normal
 
