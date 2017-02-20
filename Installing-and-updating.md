@@ -10,6 +10,7 @@ This is where you can get [Composer](https://getcomposer.org/download/), also fo
 - [1.2 Download & Installation for contributing](#1.2)
 - [1.3 Download through Drupal.org](#1.3)
 - [1.3.1 Installation of Social User Export] (#1.3.1)
+- [1.4 Installing on Pantheon](#1.4)
 
 ## <a name="1.1"></a> 1.1 Quick Download & installation ##
 
@@ -165,3 +166,8 @@ Note: at the moment not all changes are imported correctly, e.g. block configura
 **5. Finalising installation.**
 
 That's it! Open Social is updated to the latest version on your local environment. Depending on your own workflow you may want to re-do this on another environment or export the configuration and add the changes to version control.
+
+## <a name="1.4"></a> 1.4 Installation on Pantheon ##
+
+See this amazing contribution by the Drupal Community at https://github.com/lquessenberry/OpenSocialOnPantheon
+to get Open Social installed on Pantheon.
