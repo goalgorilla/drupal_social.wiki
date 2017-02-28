@@ -10,6 +10,7 @@ This is where you can get [Composer](https://getcomposer.org/download/), also fo
 - [1.2 Download & Installation for contributing](#1.2)
 - [1.3 Download through Drupal.org](#1.3)
 - [1.3.1 Installation of Social User Export] (#1.3.1)
+- [1.3.2 Installation of Social Login] (#1.3.2)
 - [1.4 Installing on Pantheon](#1.4)
 
 ## <a name="1.1"></a> 1.1 Quick Download & installation ##
@@ -81,7 +82,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     docker run -d -p 80:80 --name=proxy -v /var/run/docker.sock:/tmp/docker.sock:ro jwilder/nginx-proxy
     ```
 
-## <a name="1.3"></a> 1.3 Download & Installation through drupal.org ##
+## <a name="1.3"></a> 1.3 Download & Installation through drupal.org WE RECOMMEND USING COMPOSER ##
 
 1. Download it through [Our project page](http://www.drupal.org/project/social)
 
@@ -102,6 +103,23 @@ Did you download Open Social through drupal.org and not composer? And you want t
 
 ```
 composer require drupal/csv_serialization
+```
+
+## <a name="1.3.2"></a> 1.3.2 Installation of Social Login ##
+
+Did you download Open Social through drupal.org and not composer? And you want to use the Social Login? 
+Follow these additional installation steps.
+
+1. We need to add the library for being able to use our social login feature.:
+
+```
+composer require facebook/graph-sdk:^5.4
+composer require google/apiclient:^2.1
+composer require php-http/curl-client:^1.6
+composer require guzzlehttp/psr7:^1.3
+composer require php-http/message:^1.4
+composer require happyr/linkedin-api-client:^1.0
+composer require abraham/twitteroauth:^0.7.2
 ```
 
 # 2. Updating Open Social #
