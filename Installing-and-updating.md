@@ -93,6 +93,14 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     ```
     composer config repositories.drupal composer https://packages.drupal.org/8
     composer require "drupal/address ~1.0"
+    composer require "drupal/social_auth 1.0-beta3"
+    composer require "facebook/graph-sdk ^5.4"
+    composer require "google/apiclient ^2.1"
+    composer require "php-http/curl-client ^1.6"
+    composer require "guzzlehttp/psr7 ^1.3"
+    composer require "php-http/message ^1.4"
+    composer require "happyr/linkedin-api-client ^1.0"
+    composer require "abraham/twitteroauth" ^0.7.2"
     ```
 
 ## <a name="1.3.1"></a> 1.3.1 Installation of Social User Export ##
