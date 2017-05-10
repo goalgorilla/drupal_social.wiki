@@ -13,9 +13,9 @@ We are also available on Slack. Visit [https://www.drupal.org/slack](https://www
 
 Every week we are available on IRC & Slack on:
 
-**Wednesday** between 16:00 CET and 17:00 CET
+**Wednesday** between 16:00 and 17:00 Europe/Amsterdam Timezone
 
-**Friday**    between 10:00 CET and 11:00 CET
+**Friday**    between 10:00 and 11:00 Europe/Amsterdam Timezone
 
 
 
