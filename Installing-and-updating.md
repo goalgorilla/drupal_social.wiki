@@ -18,7 +18,7 @@ This is where you can get [Composer](https://getcomposer.org/download/), also fo
 1. Run this command and replace DIRECTORY with the directory of your choice this is where Open Social will be installed.
 
     ```
-composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction
+    composer create-project goalgorilla/social_template:dev-master DIRECTORY --no-interaction
     ```
 
 2. The Drupal Root is in DIRECTORY/html. 
