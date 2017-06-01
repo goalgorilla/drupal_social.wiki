@@ -14,7 +14,7 @@ To ensure that attachments and images on nodes, comments, posts, profiles and gr
 
 *For Open Social sites installed on rc6 or higher:*
 
-1. Check if you've set-up the [Private file system|https://www.drupal.org/docs/8/core/modules/file/overview#content-accessing-private-files] on your server.
+1. Check if you've set-up the [Private File System](https://www.drupal.org/docs/8/core/modules/file/overview#content-accessing-private-files) on your server.
 2. Verify you have decided to enable the private file system module during installation.
 3. Go to admin > reports > status and make sure you don't see any errors or warnings. In addition you should see "Private file system path is set" for requirement "Social Private Files".
 4. You can verify your uploaded files. These should contain the path `/system/files`
