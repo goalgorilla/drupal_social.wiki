@@ -24,14 +24,14 @@ After this you might want to clear the cache of your drush app:
 ### Adding content
 To add content use the following command:
 
-    drush sda file user group topic event eventenrollment comment post
+    drush demo-content-add file user group topic event event_enrollment comment post like
 
 The order (e.g. file -> user -> group) is important because the content is dependent on each other.
 
 ### Removing content
 To remove content use:
 
-    drush sdr file user topic event eventenrollment comment
+    drush demo-content-remove file user group topic event event_enrollment comment post like
 
 ## Demo accounts
 The demo account that are create have a simple username and the password is the same as the username. Below the demo account you can login with:
