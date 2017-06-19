@@ -100,7 +100,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     composer require "guzzlehttp/psr7 ^1.3"
     composer require "php-http/message ^1.4"
     composer require "happyr/linkedin-api-client ^1.0"
-    composer require "abraham/twitteroauth" ^0.7.2"
+    composer require "abraham/twitteroauth ^0.7.2"
     ```
 
 ## <a name="1.3.1"></a> 1.3.1 Installation of Social User Export ##
