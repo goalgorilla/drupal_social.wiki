@@ -101,6 +101,7 @@ Note that the docker projects have to be somewhere in your /Users/ directory in 
     composer require "php-http/message ^1.4"
     composer require "happyr/linkedin-api-client ^1.0"
     composer require "abraham/twitteroauth ^0.7.2"
+    composer require "swiftmailer/swiftmailer 5.4.8"
     ```
 
 ## <a name="1.3.1"></a> 1.3.1 Installation of Social User Export ##
