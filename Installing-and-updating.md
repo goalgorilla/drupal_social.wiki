@@ -4,6 +4,9 @@ We highly recommend using composer for installing and updating Open Social.
 
 This is where you can get [Composer](https://getcomposer.org/download/), also for downloading it through drupal.org, you still need it for a proper installation.
 
+## Requirements
+Pictures that are made on a mobile phone often do not have the correct orientation. To automatically set the correct orientation to images uploaded from your mobile phone you should have the `php exif` extension installed. This requirement is not mandatory and everything (except for autorotation) will work properly. See the PHP documentation [here](http://php.net/manual/en/book.exif.php) for more details.
+
 # 1. Installation #
 
 - [1.1 Quick Download & installation (RECOMMENDED)](#1.1)
@@ -12,9 +15,6 @@ This is where you can get [Composer](https://getcomposer.org/download/), also fo
 - [1.3.1 Installation of Social User Export] (#1.3.1)
 - [1.3.2 Installation of Social Login] (#1.3.2)
 - [1.4 Installing on Pantheon](#1.4)
-
-## Requirements
-Pictures that are made on a mobile phone often do not have the correct orientation. To automatically set the correct orientation to images uploaded from your mobile phone you should have the `php exif` extension installed. This requirement is not mandatory and everything (except for autorotation) will work properly. See the PHP documentation [here](http://php.net/manual/en/book.exif.php) for more details.
 
 ## <a name="1.1"></a> 1.1 Quick Download & installation (RECOMMENDED) ##
 
