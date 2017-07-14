@@ -8,7 +8,7 @@ Below some starting suggestions:
 
 [Contributing to Open Social (code)](https://github.com/goalgorilla/drupal_social/wiki/Contributing-to-Open-Social)
 
-[Support](https://github.com/goalgorilla/drupal_social/wiki/Support)
+[Support](https://github.com/goalgorilla/drupal_social/wiki/!Support)
 
 [Links](https://github.com/goalgorilla/drupal_social/wiki/Links)
 
